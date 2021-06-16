@@ -71,17 +71,17 @@ GPIO initialization and enabling for every peripheral on board.
 BSP GPIO includes following public functions:
 
 ```C
-void bsp_gpio_init(void)
-void bsp_usart2_gpio_init(void)
-void bsp_spi_gpio_init(void)
+void bsp_gpio_init(void);
+void bsp_usart2_gpio_init(void);
+void bsp_spi_gpio_init(void);
 ```
 
 and following static function:
 
 ```C
-static void bsp_stepper_gpio_init(void)
-static void bsp_bjt_gpio_init(void)
-static void bsp_led_gpio_init(void)
+static void bsp_stepper_gpio_init(void);
+static void bsp_bjt_gpio_init(void);
+static void bsp_led_gpio_init(void);
 ```
 #### Public functions explanation
 - `void bsp_gpio_init(void)`
