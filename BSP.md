@@ -1,14 +1,14 @@
 # Board Support Package - Valve TFUC
 
-A layer of software containing hardware specific drivers and other routies that allow embedded system to function in particular hardware environment. All *Valve* hardware specific implementation is contained here.
+A layer of software containing hardware specific drivers and other routines that allow embedded system to function in particular hardware environment. All project hardware specific implementation is contained here.
 ## Folder Architecture
 `\bsp` folder will be used for board support package. Find BSP folder architecture below for mentioned files.
 ```
 bsp
  ┣ inc
- ┃ ┗ bsp
- ┃ ┃ ┃ adc.h
- ┃ ┃ ┗ bsp_valve.h
+ ┃ ┃
+ ┃ ┗ adc.h
+ ┃ ┗ bsp_valve.h
  
  ┗ src
  ┃ ┃ adc.c
