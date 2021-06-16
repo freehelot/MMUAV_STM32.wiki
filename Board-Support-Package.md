@@ -76,7 +76,7 @@ void bsp_usart2_gpio_init(void);
 void bsp_spi_gpio_init(void);
 ```
 
-and following static function:
+and following private functions:
 
 ```C
 static void bsp_stepper_gpio_init(void);
@@ -91,6 +91,13 @@ Initializes USART2 GPIOs
 - `void bsp_spi_gpio_init(void)`
 Initializes SPI1 GPIOs
 
+#### Private functions explanation
+- `static void bsp_stepper_gpio_init(void)`
+Initializes stepper GPIOs
+- `static void bsp_bjt_gpio_init(void)`
+Initializes BJT for stepper voltage switch
+- `static void bsp_led_gpio_init(void)`
+Initializes LEDs
 ---
 
 
