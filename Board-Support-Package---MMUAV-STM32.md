@@ -1,5 +1,3 @@
-# Board Support Package - MMUAV STM32
-
 A layer of software containing hardware specific drivers and other routines that allow embedded system to function in particular hardware environment. All project hardware specific implementation is contained here.
 ## Folder Architecture
 `\bsp` folder will be used for board support package. Find BSP folder architecture below for mentioned files.
