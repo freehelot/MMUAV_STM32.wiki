@@ -8,12 +8,24 @@ void tmc_init(void);
 void tmc_write(uint8_t cmd, uint32_t data);
 ```
 
-
-```C
-
-
-```
-
 #### Function explanation
 - `void tmc_init(void)`
-Initialize stepper drivers in their startup configuration
+Initialize TMC2130 stepper drivers in their startup configuration by writing to registers according to datasheet
+- `void tmc_io_write(uint8_t cmd, uint32_t data)`
+Function that writes to stepper driver via spi (command and data)
+- `void tmc_io_config(void)`
+Sets microstepping and initial data tested working best on the platform.
+- `void tmc_status(void)`
+Currently not implemented, writes to stepper drivers to receive response via logic analyzer.
+- `void tmc_io_step_millis(uint32_t millis)`
+Function for doing step on stepper motors in millis 
+- `void tmc_io_step_usec(uint32_t usec)`
+Function for doing step on stepper motors in usec 
+- `void tmc_enable(void)`
+Enables tmc stepper drivers
+- `void tmc_disable(void)`
+Disables tmc stepper drivers
+- `void tmc_power_on(void)`
+Powers on the tmc stepper driver via BJT mosfet.
+- `void tmc_power_off(void)`
+Powers off the tmc stepper driver via BJT mosfet.
