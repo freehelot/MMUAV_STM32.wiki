@@ -99,5 +99,36 @@ Initializes BJT for stepper voltage switch
 - `static void bsp_led_gpio_init(void)`
 Initializes LEDs
 ---
+### **SPI**
+- file: bsp_spi.c
+- header: bsp_spi.h
+- documentation:  
+SPI initialization for SPI1.
 
+---
+### **USART**
+- file: bsp_usart.c
+- header: bsp_usart.h
+- documentation:  
+USART initialization for USART2
 
+---
+### **SYS**
+- file: bsp_sys.c
+- header: bsp_sys.h
+- documentation:  
+Clock configuration and error handler implementation.
+
+---
+### **TIM**
+- file: bsp_tim.c
+- header: bsp_tim.h
+- documentation:  
+Timer 2 initialization and non-blocking functions for delays and/or waiting in microseconds.
+
+---
+### **BSP**
+- file: bsp.c
+- header: bsp.h
+- documentation:  
+Main file which calls other bsp files and initializes everything in correct order.
