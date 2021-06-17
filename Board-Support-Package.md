@@ -3,23 +3,23 @@ A layer of software containing hardware specific drivers and other routines that
 `\bsp` folder will be used for board support package. Find BSP folder architecture below for mentioned files.
 ```
 bsp
- ┣ inc
- ┃ ┃
- ┃ ┗ bsp.h
- ┃ ┗ bsp_gpio.h
- ┃ ┗ bsp_spi.h
- ┃ ┗ bsp_sys.h
- ┃ ┗ bsp_tim.h
- ┃ ┗ bsp_usart.h
+ ├── inc
+ ┃   ┃
+ ┃   ├── bsp.h
+ ┃   ├── bsp_gpio.h
+ ┃   ├── bsp_spi.h
+ ┃   ├── bsp_sys.h
+ ┃   ├── bsp_tim.h
+ ┃   └── bsp_usart.h
  ┃  
- ┗ src
- ┃ ┃ 
- ┃ ┗ bsp.c
- ┃ ┗ bsp_gpio.c
- ┃ ┗ bsp_spi.c
- ┃ ┗ bsp_sys.c
- ┃ ┗ bsp_tim.c
- ┃ ┗ bsp_usart.c
+ ├── src
+ ┃   ┃ 
+ ┃   ├── bsp.c
+ ┃   ├── bsp_gpio.c
+ ┃   ├── bsp_spi.c
+ ┃   ├── bsp_sys.c
+ ┃   ├── bsp_tim.c
+ ┃   └── bsp_usart.c
 ```
 ---
 ### **GPIO**
