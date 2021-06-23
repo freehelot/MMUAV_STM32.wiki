@@ -10,6 +10,8 @@ void mw_tmc2130_io_write(uint8_t cs, uint8_t cmd, uint32_t data);
 
 #### Function explanation
 - `void mw_tmc2130_io_write(uint8_t cs, uint8_t cmd, uint32_t data);`
+Function that writes to stepper driver via spi (command and data) to a desired driver (cs - chip select)
+
 
 - `void tmc_init(void)`
 Initialize TMC2130 stepper drivers in their startup configuration by writing to registers according to datasheet
