@@ -74,6 +74,10 @@ BSP GPIO includes following public functions:
 void bsp_gpio_init(void);
 void bsp_usart2_gpio_init(void);
 void bsp_spi_gpio_init(void);
+
+void bsp_gpio_chipselect(uint8_t cs);
+void bsp_gpio_chipselect_reset(void);
+void bsp_gpio_chipselect_all(void);
 ```
 
 and following private functions:
@@ -90,6 +94,12 @@ Initializes all GPIO peripherals
 Initializes USART2 GPIOs
 - `void bsp_spi_gpio_init(void)`
 Initializes SPI1 GPIOs
+-`void bsp_gpio_chipselect(uint8_t cs);`
+Selects desired stepper driver  via CS pin.
+-`void bsp_gpio_chipselect_reset(void);`
+Resets all CS pins to zero
+-`void bsp_gpio_chipselect_all(void);`
+Selects all drivers by enabling all CS pins.
 
 #### Private functions explanation
 - `static void bsp_stepper_gpio_init(void)`
