@@ -5,12 +5,26 @@ TODO
 void tmc_get_status(void);
 void tmc_set_config(uint8_t mode);
 void tmc_init(void);
+
+
+
 void mw_tmc2130_io_write(uint8_t cs, uint8_t cmd, uint32_t data);
+void mw_tmc2130_io_write_all(uint8_t cmd, uint32_t data);
+void mw_tmc2130_io_write_axis(uint8_t axis, uint8_t cmd, uint32_t data);
+
 ```
 
 #### Function explanation
 - `void mw_tmc2130_io_write(uint8_t cs, uint8_t cmd, uint32_t data);`
 Function that writes to stepper driver via spi (command and data) to a desired driver (cs - chip select)
+
+- `void mw_tmc2130_io_write_all(uint8_t cmd, uint32_t data);`
+Function that writes to all stepper drivers via spi (command and data)
+
+- `void mw_tmc2130_io_write_axis(uint8_t axis, uint8_t cmd, uint32_t data);`
+Function that writes to desired stepper driver axis via spi (command and data)
+
+
 
 
 - `void tmc_init(void)`
